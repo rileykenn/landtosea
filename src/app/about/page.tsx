@@ -149,45 +149,43 @@ export default function AboutPage() {
 
       {/* ===== TEAM ===== */}
       <section className="bg-surface py-24 px-6">
-        <div className="mx-auto max-w-5xl">
+        <div className="mx-auto max-w-3xl">
           <motion.div {...fadeInUp} className="text-center mb-16">
-            <p className="section-label mb-3">Meet Our Experts</p>
+            <p className="section-label mb-3">Meet the Founder</p>
             <h2 className="text-3xl md:text-4xl font-bold text-navy-800">
-              The Skilled Team Behind Land to Sea Cleaning
+              The Heart Behind Land to Sea Cleaning
             </h2>
           </motion.div>
 
-          <div className="grid sm:grid-cols-3 gap-8">
-            {[
-              { name: "Wade Warren", role: "Owner" },
-              { name: "Cameron Williamson", role: "Co-Founder" },
-              { name: "Brooklyn Simmons", role: "Marketing Manager" },
-            ].map((member, i) => (
-              <motion.div
-                key={member.name}
-                initial={{ opacity: 0, y: 30 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ duration: 0.5, delay: i * 0.1 }}
-                className="text-center"
-              >
-                <div className="w-28 h-28 rounded-full bg-brand-100 mx-auto mb-4 flex items-center justify-center">
-                  <span className="text-brand-600 text-2xl font-bold">
-                    {member.name
-                      .split(" ")
-                      .map((n) => n[0])
-                      .join("")}
-                  </span>
-                </div>
-                <h3 className="font-bold text-lg text-navy-800">
-                  {member.name}
-                </h3>
-                <p className="text-brand-500 text-sm font-medium">
-                  {member.role}
-                </p>
-              </motion.div>
-            ))}
-          </div>
+          <motion.div
+            initial={{ opacity: 0, y: 30 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.6 }}
+            className="text-center"
+          >
+            <div className="w-44 h-44 rounded-full mx-auto mb-6 overflow-hidden shadow-lg border-4 border-white">
+              <Image
+                src="/Portrait.jpeg"
+                alt="Founder of Land to Sea Cleaning"
+                width={176}
+                height={176}
+                className="object-cover w-full h-full grayscale"
+              />
+            </div>
+            <h3 className="font-bold text-xl text-navy-800">
+              Founder & Owner
+            </h3>
+            <p className="text-brand-500 text-sm font-medium mt-1">
+              Land to Sea Cleaning Co
+            </p>
+            <p className="text-navy-400 leading-relaxed mt-4 max-w-lg mx-auto">
+              Passionate about delivering spotless spaces and sustainable
+              cleaning solutions across the Illawarra region. Founded in 2020
+              with a vision to raise the standard of cleaning services through
+              eco-friendly practices and exceptional attention to detail.
+            </p>
+          </motion.div>
         </div>
       </section>
 
