@@ -174,10 +174,10 @@ export default function AboutPage() {
               />
             </div>
             <h3 className="font-bold text-xl text-navy-800">
-              Founder & Owner
+              Haley Short
             </h3>
             <p className="text-brand-500 text-sm font-medium mt-1">
-              Land to Sea Cleaning Co
+              Founder & Owner
             </p>
             <p className="text-navy-400 leading-relaxed mt-4 max-w-lg mx-auto">
               Passionate about delivering spotless spaces and sustainable
