@@ -254,17 +254,17 @@ export default function HomePage() {
             <motion.div {...fadeInUp}>
               <p className="section-label mb-3">About Us</p>
               <h2 className="text-3xl md:text-4xl font-bold text-navy-800 mb-6">
-                Discover the Passion Behind Land to Sea Cleaning Services
+                Meet Haley — The Heart Behind Land to Sea Cleaning Co
               </h2>
               <p className="text-navy-400 leading-relaxed mb-4">
-                Founded in 2020, Land to Sea Cleaning quickly became a trusted
-                cleaning service in Illawarra, focusing on residential and
-                commercial needs while emphasising eco-friendliness and
-                exceptional customer service.
+                Proud mum of three, former makeup artist turned cleaning business
+                owner. With a background in HR and operational training, Haley
+                built Land to Sea Cleaning Co around what matters most — family,
+                flexibility, and delivering high standards.
               </p>
               <p className="text-navy-400 leading-relaxed mb-8">
-                Land to Sea Cleaning blends professionalism with sustainability
-                to provide top-tier cleaning solutions.
+                We genuinely care — not just about cleaning, but about how your
+                space feels when we leave. Every single time.
               </p>
               <Link href="/about" className="btn-primary">
                 Read More

@@ -22,7 +22,7 @@ export default function PageHero({ label, title, subtitle, image }: PageHeroProp
         sizes="100vw"
       />
       <div className="page-hero-overlay" />
-      <div className="relative z-10 text-center px-6 py-20 max-w-3xl mx-auto">
+      <div className="relative z-10 text-center px-6 pt-32 pb-20 max-w-3xl mx-auto">
         <motion.p
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
